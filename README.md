@@ -54,4 +54,5 @@ macOS arm64 uses `cargo-zigbuild` with Zig 0.16.0 and the macOS 15.5 SDK, and
 Windows x64 uses MinGW-w64 with the `x86_64-pc-windows-gnu` Rust target. To build
 the macOS archive locally from Linux, set `SDKROOT` to the macOS SDK directory.
 
-[Third-party notices](THIRD_PARTY_NOTICES.md)
+Release archives include a `THIRD_PARTY_NOTICES.md` generated from the locked
+dependencies. Run `make notices` to generate a local copy.
